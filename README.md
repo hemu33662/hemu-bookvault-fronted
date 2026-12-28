@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BookvaultApp
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
@@ -26,3 +27,6 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
 # bookvault-fronted
+=======
+# hemu-bookvault-fronted
+>>>>>>> 04fb6cdf7cf31cd70748c2de38d9435138010aa9
